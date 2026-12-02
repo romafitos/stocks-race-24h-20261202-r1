@@ -28,6 +28,8 @@ trades rarely, holds long, and banks profits in slices.
   the filled-order count toward the 20-trade guardrail without extra
   round trips.
 - **Size:** 35% of equity per entry, capped by the 50% weight cap.
+  Cash never goes below zero and no position is ever resized after entry
+  except by the ladder sells above.
 
 ## Local dev-window result (faithful replay, validated to the cent
 against the kit's `grade-local` on the buy-and-hold baseline)
